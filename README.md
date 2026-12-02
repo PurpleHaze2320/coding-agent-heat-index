@@ -7,7 +7,7 @@
 
 > The daily leaderboard for AI coding agents. Cursor, Claude Code, Cline, Aider, Codex, Gemini CLI and 6 more — ranked by real momentum, not marketing.
 
-> Tracking **12** agents | **816.4k** combined stars | **+11** stars this week | Updated **2026-11-30 20:53 UTC**
+> Tracking **12** agents | **817.0k** combined stars | **+10** stars this week | Updated **2026-12-02 05:27 UTC**
 
 ## Why This Exists
 
@@ -25,14 +25,14 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 | Rank | Agent | Heat | Stars | ⭐ 7d | Commits (4w) | Last Release | Category |
 |------|-------|:----:|------:|:-----:|:------------:|:------------:|----------|
-| 1 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 🔥🔥 **69.8** | 109.4k | — | 78 | 6 days ago | `cli-agent` |
-| 2 | [Claude Code](https://github.com/anthropics/claude-code) | 🔥🔥 **69.2** | 157.6k | — | 230 | 5 days ago | `cli-agent` |
-| 3 | [Codex CLI](https://github.com/openai/codex) | 🔥🔥 **68.3** | 136.9k | — | 1398 | 6 days ago | `cli-agent` |
-| 4 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | 🔥🔥 **65.8** | 28.2k | — | 575 | 3 days ago | `vscode-extension` |
-| 5 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | 🔥 **57.5** | 94.6k | — | 433 | today | `autonomous-agent` |
-| 6 | [Cline](https://github.com/cline/cline) | 🔥 **56.7** | 72.0k | — | 66 | 4 days ago | `vscode-extension` |
-| 7 | [Goose](https://github.com/block/goose) | 🔥 **56.5** | 57.2k | — | 242 | 4 days ago | `cli-agent` |
-| 8 | [Roo Code](https://github.com/RooCodeInc/Roo-Code) | 🟡 **36.2** | 24.2k | ↗️ +11 | 0 | 6 mo ago | `vscode-extension` |
+| 1 | [Claude Code](https://github.com/anthropics/claude-code) | 🔥🔥 **69.4** | 157.8k | — | 242 | today | `cli-agent` |
+| 2 | [Codex CLI](https://github.com/openai/codex) | 🔥🔥 **68.3** | 137.0k | — | 1421 | today | `cli-agent` |
+| 3 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 🔥🔥 **68.0** | 109.5k | — | 76 | 8 days ago | `cli-agent` |
+| 4 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | 🔥🔥 **65.7** | 28.2k | — | 613 | 4 days ago | `vscode-extension` |
+| 5 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | 🔥 **57.5** | 94.7k | — | 419 | 2 days ago | `autonomous-agent` |
+| 6 | [Goose](https://github.com/block/goose) | 🔥 **56.4** | 57.2k | — | 238 | 6 days ago | `cli-agent` |
+| 7 | [Cline](https://github.com/cline/cline) | 🔥 **56.2** | 72.0k | — | 60 | 5 days ago | `vscode-extension` |
+| 8 | [Roo Code](https://github.com/RooCodeInc/Roo-Code) | 🟡 **35.8** | 24.2k | ↗️ +10 | 0 | 6 mo ago | `vscode-extension` |
 | 9 | [Continue](https://github.com/continuedev/continue) | 🟠 **27.2** | 36.6k | — | 0 | 5 mo ago | `vscode-extension` |
 | 10 | [Aider](https://github.com/Aider-AI/aider) | 🟠 **19.5** | 50.3k | — | 0 | 1y ago | `cli-agent` |
 | 11 | [Plandex](https://github.com/plandex-ai/plandex) | 🟠 **16.1** | 15.9k | — | 0 | 1y ago | `cli-agent` |
@@ -42,16 +42,16 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 ## 🥊 Today's Head-to-Head
 
-**Gemini CLI** vs **Claude Code** — the two hottest agents right now.
+**Claude Code** vs **Codex CLI** — the two hottest agents right now.
 
-| Metric | Gemini CLI | Claude Code | Winner |
+| Metric | Claude Code | Codex CLI | Winner |
 |--------|:-:|:-:|:-:|
-| Heat Score | 69.8 | 69.2 | **Gemini CLI** |
-| Stars | 109.4k | 157.6k | **Claude Code** |
+| Heat Score | 69.4 | 68.3 | **Claude Code** |
+| Stars | 157.8k | 137.0k | **Claude Code** |
 | Stars (7d) | 0 | 0 | — |
-| Commits (4w) | 78 | 230 | **Claude Code** |
-| Contributors | 703 | 60 | **Gemini CLI** |
-| Days since release | 6 | 5 | **Claude Code** |
+| Commits (4w) | 242 | 1421 | **Codex CLI** |
+| Contributors | 60 | 753 | **Codex CLI** |
+| Days since release | 0 | 0 | — |
 
 ---
 
@@ -59,8 +59,8 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 | Tier | Agents | Avg Heat | Total Stars |
 |------|--------|---------:|------------:|
-| Big Lab | 3 | 69.1 | 404.0k |
-| Indie / Open Source | 8 | 36.0 | 355.3k |
+| Big Lab | 3 | 68.6 | 404.4k |
+| Indie / Open Source | 8 | 35.9 | 355.4k |
 
 ---
 
@@ -68,9 +68,9 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 | Agent | Star Velocity | Release Freshness | Commit Activity | Issue Health | Community | Fork Ratio | npm |
 |-------|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Gemini CLI** | 0 | 100 | 77 | 95 | 100 | 100 | 100 |
-| **Claude Code** | 0 | 100 | 95 | 85 | 66 | 100 | 100 |
+| **Claude Code** | 0 | 100 | 96 | 86 | 66 | 100 | 100 |
 | **Codex CLI** | 0 | 100 | 100 | 33 | 100 | 100 | 100 |
+| **Gemini CLI** | 0 | 88 | 76 | 95 | 100 | 100 | 100 |
 | **Kilo Code** | 0 | 100 | 100 | 82 | 100 | 100 | — |
 | **OpenHands** | 0 | 100 | 100 | 0 | 100 | 100 | — |
 
@@ -78,13 +78,13 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 ## 📦 Recent Releases
 
-- **OpenHands** [`v1.47.0`](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0) — today
-- **Kilo Code** [`v7.8.40`](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40) — 3 days ago
-- **Cline** [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) — 4 days ago
-- **Goose** [`v1.61.1`](https://github.com/aaif-goose/goose/releases/tag/v1.61.1) — 4 days ago
-- **Claude Code** [`v2.1.332`](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) — 5 days ago
-- **Gemini CLI** [`v0.71.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1) — 6 days ago
-- **Codex CLI** [`rust-v0.172.0`](https://github.com/openai/codex/releases/tag/rust-v0.172.0) — 6 days ago
+- **Codex CLI** [`rust-v0.173.0`](https://github.com/openai/codex/releases/tag/rust-v0.173.0) — today
+- **Claude Code** [`v2.1.334`](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — today
+- **OpenHands** [`v1.47.0`](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0) — 2 days ago
+- **Kilo Code** [`v7.8.40`](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40) — 4 days ago
+- **Cline** [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) — 5 days ago
+- **Goose** [`v1.61.1`](https://github.com/aaif-goose/goose/releases/tag/v1.61.1) — 6 days ago
+- **Gemini CLI** [`v0.71.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1) — 8 days ago
 - **Continue** [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) — 5 mo ago
 - **Roo Code** [`v3.54.0`](https://github.com/RooCodeInc/Roo-Code/releases/tag/v3.54.0) — 6 mo ago
 - **Aider** [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) — 1y ago
@@ -93,11 +93,11 @@ fork ratio, and weekly npm downloads. No vibes, no vendor-picked benchmarks — 
 
 ## 💡 Today's Insights
 
-- **Hottest agent**: Gemini CLI with a Heat Score of 69.8
-- **Fastest growing**: Roo Code gained **+11** stars this week
-- **Most active development**: Codex CLI with **1398** commits in the last 4 weeks
+- **Hottest agent**: Claude Code with a Heat Score of 69.4
+- **Fastest growing**: Roo Code gained **+10** stars this week
+- **Most active development**: Codex CLI with **1421** commits in the last 4 weeks
 - **Biggest community**: Kilo Code with **1276** contributors
-- **Most installed (npm, weekly)**: Codex CLI with **26.6M** downloads
+- **Most installed (npm, weekly)**: Codex CLI with **26.8M** downloads
 - **Losing steam**: Roo Code, Continue, Aider haven't shipped a release in 60+ days
 
 ---
@@ -143,6 +143,6 @@ Edit `config.yaml` and add an entry under `agents:`
 
 ---
 
-*Powered by GitHub Actions • Data refreshed daily • Last run: 2026-11-30 20:53 UTC*
+*Powered by GitHub Actions • Data refreshed daily • Last run: 2026-12-02 05:27 UTC*
 
 *Built because developers deserve an unbiased leaderboard for the tools we use every day.*
