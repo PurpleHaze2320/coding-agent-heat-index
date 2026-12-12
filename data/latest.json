@@ -9,16 +9,16 @@
     "npm": "@anthropic-ai/claude-code",
     "vscode_extension": null,
     "metrics": {
-      "stars": 159012,
-      "forks": 25298,
-      "open_issues": 12900,
-      "closed_issues": 100791,
+      "stars": 159087,
+      "forks": 25142,
+      "open_issues": 12318,
+      "closed_issues": 101558,
       "contributors": 60,
       "stars_7d": 0,
       "stars_30d": 0,
-      "commits_4w": 278,
-      "days_since_release": 0,
-      "npm_weekly": 12115117
+      "commits_4w": 256,
+      "days_since_release": 1,
+      "npm_weekly": 11714455
     },
     "latest_release": {
       "tag": "v2.1.346",
@@ -26,16 +26,16 @@
       "published_at": "2026-12-11T19:54:56Z",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
     },
-    "pushed_at": "2026-12-11T19:54:56Z",
+    "pushed_at": "2026-12-12T23:24:59Z",
     "language": "TypeScript",
     "license": null,
     "html_url": "https://github.com/anthropics/claude-code",
-    "heat_score": 70.2,
+    "heat_score": 70.0,
     "score_components": {
       "star_velocity": 0,
       "release_freshness": 100,
-      "commit_activity": 98.7,
-      "issue_health": 88.7,
+      "commit_activity": 97.2,
+      "issue_health": 89.2,
       "community": 66.1,
       "fork_ratio": 100,
       "npm_velocity": 100
@@ -51,8 +51,8 @@
     "npm": null,
     "vscode_extension": null,
     "metrics": {
-      "stars": 33400,
-      "forks": 2288,
+      "stars": 33404,
+      "forks": 2287,
       "open_issues": 4,
       "closed_issues": 0,
       "contributors": 33,
@@ -88,15 +88,15 @@
     "npm": null,
     "vscode_extension": "saoudrizwan.claude-dev",
     "metrics": {
-      "stars": 72188,
-      "forks": 8096,
-      "open_issues": 1893,
-      "closed_issues": 4227,
+      "stars": 72209,
+      "forks": 8104,
+      "open_issues": 1894,
+      "closed_issues": 4233,
       "contributors": 357,
       "stars_7d": 0,
       "stars_30d": 0,
       "commits_4w": 43,
-      "days_since_release": 15,
+      "days_since_release": 16,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -105,14 +105,14 @@
       "published_at": "2026-11-26T09:57:49Z",
       "url": "https://github.com/cline/cline/releases/tag/v4.1.28"
     },
-    "pushed_at": "2026-12-11T17:57:08Z",
+    "pushed_at": "2026-12-12T13:11:32Z",
     "language": "TypeScript",
     "license": "Apache-2.0",
     "html_url": "https://github.com/cline/cline",
-    "heat_score": 51.3,
+    "heat_score": 51.1,
     "score_components": {
       "star_velocity": 0,
-      "release_freshness": 78.0,
+      "release_freshness": 76.5,
       "commit_activity": 66.3,
       "issue_health": 69.1,
       "community": 94.6,
@@ -130,15 +130,15 @@
     "npm": null,
     "vscode_extension": null,
     "metrics": {
-      "stars": 50437,
+      "stars": 50453,
       "forks": 5177,
-      "open_issues": 2039,
-      "closed_issues": 3210,
+      "open_issues": 2041,
+      "closed_issues": 3211,
       "contributors": 182,
       "stars_7d": 0,
       "stars_30d": 0,
       "commits_4w": 0,
-      "days_since_release": 489,
+      "days_since_release": 490,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -156,7 +156,7 @@
       "star_velocity": 0,
       "release_freshness": 0,
       "commit_activity": 0,
-      "issue_health": 61.2,
+      "issue_health": 61.1,
       "community": 83.8,
       "fork_ratio": 100,
       "npm_velocity": 0
@@ -172,10 +172,10 @@
     "npm": null,
     "vscode_extension": "Continue.continue",
     "metrics": {
-      "stars": 36654,
-      "forks": 5629,
+      "stars": 36663,
+      "forks": 5634,
       "open_issues": 878,
-      "closed_issues": 6520,
+      "closed_issues": 6522,
       "contributors": 507,
       "stars_7d": 0,
       "stars_30d": 0,
@@ -214,24 +214,24 @@
     "npm": null,
     "vscode_extension": null,
     "metrics": {
-      "stars": 95377,
-      "forks": 12811,
-      "open_issues": 1381,
+      "stars": 95436,
+      "forks": 12825,
+      "open_issues": 1376,
       "closed_issues": 0,
-      "contributors": 615,
+      "contributors": 616,
       "stars_7d": 0,
       "stars_30d": 0,
-      "commits_4w": 366,
+      "commits_4w": 380,
       "days_since_release": 0,
       "npm_weekly": 0
     },
     "latest_release": {
-      "tag": "v1.53.0",
-      "name": "v1.53.0",
-      "published_at": "2026-12-11T02:24:09Z",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0"
+      "tag": "v1.54.0",
+      "name": "v1.54.0",
+      "published_at": "2026-12-12T19:42:56Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0"
     },
-    "pushed_at": "2026-12-12T00:04:24Z",
+    "pushed_at": "2026-12-12T19:42:56Z",
     "language": "TypeScript",
     "license": "MIT",
     "html_url": "https://github.com/OpenHands/OpenHands",
@@ -256,33 +256,33 @@
     "npm": "@openai/codex",
     "vscode_extension": null,
     "metrics": {
-      "stars": 137986,
-      "forks": 21849,
-      "open_issues": 30371,
-      "closed_issues": 14638,
-      "contributors": 772,
+      "stars": 138093,
+      "forks": 21859,
+      "open_issues": 30551,
+      "closed_issues": 14658,
+      "contributors": 773,
       "stars_7d": 0,
       "stars_30d": 0,
-      "commits_4w": 1534,
+      "commits_4w": 1539,
       "days_since_release": 0,
-      "npm_weekly": 29567741
+      "npm_weekly": 29838920
     },
     "latest_release": {
-      "tag": "rust-v0.177.3",
-      "name": "0.177.3",
-      "published_at": "2026-12-11T23:26:08Z",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3"
+      "tag": "rust-v0.177.4",
+      "name": "0.177.4",
+      "published_at": "2026-12-12T21:59:07Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
     },
-    "pushed_at": "2026-12-12T00:22:48Z",
+    "pushed_at": "2026-12-12T20:56:37Z",
     "language": "Rust",
     "license": "Apache-2.0",
     "html_url": "https://github.com/openai/codex",
-    "heat_score": 68.3,
+    "heat_score": 68.2,
     "score_components": {
       "star_velocity": 0,
       "release_freshness": 100,
       "commit_activity": 100,
-      "issue_health": 32.5,
+      "issue_health": 32.4,
       "community": 100,
       "fork_ratio": 100,
       "npm_velocity": 100
@@ -298,16 +298,16 @@
     "npm": "@google/gemini-cli",
     "vscode_extension": null,
     "metrics": {
-      "stars": 109914,
-      "forks": 15133,
-      "open_issues": 835,
-      "closed_issues": 14079,
+      "stars": 109926,
+      "forks": 15146,
+      "open_issues": 847,
+      "closed_issues": 14083,
       "contributors": 706,
       "stars_7d": 0,
       "stars_30d": 0,
       "commits_4w": 46,
-      "days_since_release": 3,
-      "npm_weekly": 609815
+      "days_since_release": 4,
+      "npm_weekly": 620993
     },
     "latest_release": {
       "tag": "v0.73.0",
@@ -315,7 +315,7 @@
       "published_at": "2026-12-08T22:45:44Z",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0"
     },
-    "pushed_at": "2026-12-12T01:10:07Z",
+    "pushed_at": "2026-12-12T20:39:02Z",
     "language": "TypeScript",
     "license": "Apache-2.0",
     "html_url": "https://github.com/google-gemini/gemini-cli",
@@ -324,7 +324,7 @@
       "star_velocity": 0,
       "release_freshness": 100,
       "commit_activity": 67.5,
-      "issue_health": 94.4,
+      "issue_health": 94.3,
       "community": 100,
       "fork_ratio": 100,
       "npm_velocity": 100
@@ -340,15 +340,15 @@
     "npm": null,
     "vscode_extension": null,
     "metrics": {
-      "stars": 57551,
-      "forks": 6797,
-      "open_issues": 641,
+      "stars": 57574,
+      "forks": 6777,
+      "open_issues": 650,
       "closed_issues": 0,
       "contributors": 715,
       "stars_7d": 0,
       "stars_30d": 0,
       "commits_4w": 204,
-      "days_since_release": 1,
+      "days_since_release": 2,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -382,15 +382,15 @@
     "npm": null,
     "vscode_extension": "RooVeterinaryInc.roo-cline",
     "metrics": {
-      "stars": 24228,
-      "forks": 3443,
+      "stars": 24225,
+      "forks": 3445,
       "open_issues": 1024,
       "closed_issues": 3011,
       "contributors": 303,
-      "stars_7d": 8,
-      "stars_30d": 27,
+      "stars_7d": 10,
+      "stars_30d": 24,
       "commits_4w": 0,
-      "days_since_release": 210,
+      "days_since_release": 211,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -403,10 +403,10 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "html_url": "https://github.com/RooCodeInc/Roo-Code",
-    "heat_score": 34.7,
+    "heat_score": 35.6,
     "score_components": {
-      "star_velocity": 31.8,
-      "release_freshness": 18.0,
+      "star_velocity": 34.7,
+      "release_freshness": 17.9,
       "commit_activity": 0,
       "issue_health": 74.6,
       "community": 92.0,
@@ -425,14 +425,14 @@
     "vscode_extension": null,
     "metrics": {
       "stars": 15939,
-      "forks": 1192,
+      "forks": 1191,
       "open_issues": 72,
       "closed_issues": 166,
       "contributors": 27,
       "stars_7d": 0,
       "stars_30d": 0,
       "commits_4w": 0,
-      "days_since_release": 513,
+      "days_since_release": 514,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -452,7 +452,7 @@
       "commit_activity": 0,
       "issue_health": 69.7,
       "community": 53.6,
-      "fork_ratio": 74.8,
+      "fork_ratio": 74.7,
       "npm_velocity": 0
     }
   },
@@ -466,15 +466,15 @@
     "npm": null,
     "vscode_extension": "kilocode.Kilo-Code",
     "metrics": {
-      "stars": 28285,
-      "forks": 3452,
-      "open_issues": 1096,
+      "stars": 28294,
+      "forks": 3451,
+      "open_issues": 1102,
       "closed_issues": 4855,
       "contributors": 1276,
       "stars_7d": 0,
       "stars_30d": 0,
-      "commits_4w": 504,
-      "days_since_release": 14,
+      "commits_4w": 502,
+      "days_since_release": 15,
       "npm_weekly": 0
     },
     "latest_release": {
@@ -483,23 +483,23 @@
       "published_at": "2026-11-27T09:22:50Z",
       "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40"
     },
-    "pushed_at": "2026-12-11T23:28:33Z",
+    "pushed_at": "2026-12-12T23:02:37Z",
     "language": "TypeScript",
     "license": "MIT",
     "html_url": "https://github.com/Kilo-Org/kilocode",
-    "heat_score": 62.6,
+    "heat_score": 62.4,
     "score_components": {
       "star_velocity": 0,
-      "release_freshness": 79.5,
+      "release_freshness": 78.0,
       "commit_activity": 100,
-      "issue_health": 81.6,
+      "issue_health": 81.5,
       "community": 100,
       "fork_ratio": 100,
       "npm_velocity": 0
     }
   },
   "_meta": {
-    "generated_at": "2026-12-12T01:13:13.475054+00:00",
+    "generated_at": "2026-12-12T23:44:27.169830+00:00",
     "agent_count": 12
   }
 }
