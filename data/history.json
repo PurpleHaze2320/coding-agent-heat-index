@@ -15364,5 +15364,67 @@
       "stars": 28385,
       "stars_7d": 0
     }
+  },
+  "2026-12-24": {
+    "Claude Code": {
+      "heat_score": 68.1,
+      "stars": 160308,
+      "stars_7d": 0
+    },
+    "Cursor": {
+      "heat_score": 9.1,
+      "stars": 33422,
+      "stars_7d": 0
+    },
+    "Cline": {
+      "heat_score": 51.7,
+      "stars": 72338,
+      "stars_7d": 0
+    },
+    "Aider": {
+      "heat_score": 19.5,
+      "stars": 50592,
+      "stars_7d": 0
+    },
+    "Continue": {
+      "heat_score": 26.8,
+      "stars": 36729,
+      "stars_7d": 0
+    },
+    "OpenHands": {
+      "heat_score": 57.5,
+      "stars": 96269,
+      "stars_7d": 0
+    },
+    "Codex CLI": {
+      "heat_score": 68.5,
+      "stars": 139892,
+      "stars_7d": 0
+    },
+    "Gemini CLI": {
+      "heat_score": 67.4,
+      "stars": 110225,
+      "stars_7d": 0
+    },
+    "Goose": {
+      "heat_score": 52.9,
+      "stars": 58171,
+      "stars_7d": 0
+    },
+    "Roo Code": {
+      "heat_score": 36.9,
+      "stars": 24214,
+      "stars_7d": 14
+    },
+    "Plandex": {
+      "heat_score": 16.1,
+      "stars": 15938,
+      "stars_7d": 0
+    },
+    "Kilo Code": {
+      "heat_score": 65.5,
+      "stars": 28396,
+      "stars_7d": 0
+    }
   }
 }
